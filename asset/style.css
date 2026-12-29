@@ -1,0 +1,543 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #591a1b;
+}
+
+a:hover {
+  color: #591a1b;
+  filter: brightness(1.08);
+}
+
+/* =========================================================================
+   STICKY NAVBAR SCROLL STATE
+   ========================================================================= */
+.sticky-nav {
+  transition: background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sticky-nav.is-scrolled {
+  background: rgba(64, 17, 18, 0.94) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28) !important;
+}
+
+/* =========================================================================
+   PARALLAX CONTAINERS & DECORATIVE DEPTH LAYERS
+   ========================================================================= */
+.parallax-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax-content {
+  position: relative;
+  z-index: 2;
+}
+
+.parallax-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+  will-change: transform;
+}
+
+.parallax-glow--gold {
+  width: 480px;
+  height: 480px;
+  top: -140px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(245, 197, 24, 0.16) 0%, rgba(245, 197, 24, 0) 70%);
+}
+
+.parallax-glow--maroon {
+  width: 520px;
+  height: 520px;
+  bottom: -180px;
+  left: -140px;
+  background: radial-gradient(circle, rgba(180, 83, 75, 0.24) 0%, rgba(180, 83, 75, 0) 70%);
+}
+
+.parallax-layer {
+  will-change: transform;
+}
+
+/* Window Parallax untuk Foto Kelas */
+.parallax-media {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.parallax-media img {
+  position: absolute;
+  top: -15%;
+  left: 0;
+  width: 100%;
+  height: 130%;
+  object-fit: cover;
+  will-change: transform;
+}
+
+/* =========================================================================
+   SCROLL REVEAL & STAGGERED CARD ANIMATION
+   ========================================================================= */
+.js-anim [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease;
+}
+
+.js-anim [data-reveal="scale"] {
+  transform: translate3d(0, 24px, 0) scale(0.97);
+}
+
+.js-anim [data-reveal].is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.js-anim [data-reveal-delay="1"] { transition-delay: 0.07s; }
+.js-anim [data-reveal-delay="2"] { transition-delay: 0.14s; }
+.js-anim [data-reveal-delay="3"] { transition-delay: 0.21s; }
+.js-anim [data-reveal-delay="4"] { transition-delay: 0.28s; }
+.js-anim [data-reveal-delay="5"] { transition-delay: 0.35s; }
+
+/* Hover lift lembut pada kartu */
+.card-anim {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-anim:hover,
+.js-anim .card-anim.is-visible:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 12px 24px rgba(89, 26, 27, 0.12);
+  transition-delay: 0s;
+}
+
+/* =========================================================================
+   ALUR TRANSFORMASI BISNIS (5 LANGKAH PROGRESIF)
+   ========================================================================= */
+.flow-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  max-width: 860px;
+  width: 100%;
+}
+
+.flow-step {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  color: #591a1b;
+  border: 2px solid var(--step-accent, #591a1b);
+  border-top-width: 6px;
+  border-radius: 12px;
+  padding: 14px 22px 14px 0;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(89, 26, 27, 0.06);
+}
+
+.flow-num {
+  flex: 0 0 68px;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -14px 0;
+  padding: 18px 0;
+  background: var(--step-accent, #591a1b);
+  color: #fff;
+  font: 800 22px/1 Montserrat, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.flow-icon {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--step-accent, #591a1b);
+  background: #fff;
+  color: var(--step-accent, #591a1b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flow-text {
+  margin: 0;
+  font: 700 18px/1.4 Montserrat, sans-serif;
+  color: #2b1415;
+}
+
+.flow-step--final {
+  background: linear-gradient(135deg, #f5c518 0%, #e7a917 100%);
+  border-color: #d49610;
+  border-top: 6px solid #591a1b;
+  box-shadow: 0 10px 26px rgba(212, 150, 16, 0.28);
+}
+
+.flow-step--final .flow-num {
+  background: #591a1b;
+  color: #f5c518;
+}
+
+.flow-step--final .flow-icon {
+  border-color: #591a1b;
+  color: #591a1b;
+  background: #fff;
+}
+
+.flow-step--final .flow-text {
+  color: #591a1b;
+}
+
+.flow-arrow {
+  display: flex;
+  justify-content: center;
+  padding: 6px 0;
+  color: #c27c5c;
+}
+
+/* =========================================================================
+   PROFIL COACH (LAYOUT RESPONSIVE + FOTO)
+   ========================================================================= */
+.coach-profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px 40px;
+}
+
+.coach-bio {
+  flex: 1 1 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.coach-photo-frame {
+  flex: 0 0 280px;
+  width: 280px;
+  max-width: 100%;
+  background: radial-gradient(circle at 50% 35%, #762527 0%, #591a1b 70%, #401112 100%);
+  border-top: 5px solid #f5c518;
+  border-radius: 14px;
+  padding: 12px 10px 0;
+  overflow: hidden;
+  box-shadow: 0 14px 30px rgba(89, 26, 27, 0.16);
+}
+
+.coach-photo-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* =========================================================================
+   FOOTER
+   ========================================================================= */
+.site-footer {
+  background: #401112;
+  color: rgba(255, 255, 255, 0.88);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 48px 24px 28px;
+  font-family: Inter, sans-serif;
+}
+
+.footer-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 28px 40px;
+}
+
+.footer-brand {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-logo {
+  width: 140px;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.footer-tagline {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 320px;
+}
+
+.footer-contact {
+  flex: 1 1 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-heading {
+  margin: 0;
+  font: 700 14px/1.3 Montserrat, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #f5c518;
+}
+
+.footer-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer-item svg {
+  flex: 0 0 18px;
+  margin-top: 3px;
+  color: #f5c518;
+}
+
+.site-footer a {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(245, 197, 24, 0.45);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #f5c518;
+  border-bottom-color: #f5c518;
+  filter: none;
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+@media (max-width: 768px) {
+  .sticky-nav {
+    padding: 10px 18px !important;
+  }
+
+  .sticky-nav-logo {
+    width: 124px !important;
+  }
+
+  .hero-section {
+    padding: 16px 18px 0 !important;
+  }
+
+  .hero-flex {
+    gap: 16px !important;
+  }
+
+  .hero-copy {
+    flex-basis: 100% !important;
+    padding: 16px 0 8px !important;
+    gap: 14px !important;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(28px, 8vw, 36px) !important;
+    line-height: 1.15 !important;
+  }
+
+  .hero-copy p {
+    font-size: 16px !important;
+    line-height: 1.55 !important;
+  }
+
+  .hero-photo {
+    width: 260px !important;
+    flex-basis: 260px !important;
+  }
+
+  .page-section {
+    padding: 40px 18px !important;
+  }
+
+  .section-inner {
+    gap: 18px !important;
+  }
+
+  .page-section h2 {
+    font-size: 25px !important;
+    line-height: 1.22 !important;
+  }
+
+  .section-lead {
+    font-size: 15.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  .card-grid {
+    gap: 12px !important;
+  }
+
+  .card-grid .card-anim {
+    padding: 16px !important;
+    gap: 6px !important;
+  }
+
+  .card-grid .card-anim h3 {
+    font-size: 18px !important;
+  }
+
+  .card-grid .card-anim p {
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+  }
+
+  .parallax-media {
+    height: 230px;
+  }
+
+  .parallax-glow--gold,
+  .parallax-glow--maroon {
+    width: 320px;
+    height: 320px;
+  }
+
+  .flow-arrow {
+    padding: 3px 0;
+  }
+
+  .flow-step {
+    gap: 12px;
+    padding: 10px 14px 10px 0;
+  }
+
+  .flow-num {
+    flex-basis: 50px;
+    font-size: 18px;
+    padding: 14px 0;
+  }
+
+  .flow-icon {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .flow-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .flow-text {
+    font-size: 15px;
+    line-height: 1.35;
+  }
+
+  /* Scroll reveal tetap halus dan responsif di mobile */
+  .js-anim [data-reveal] {
+    transform: translate3d(0, 20px, 0);
+    transition-duration: 0.55s;
+  }
+
+  .js-anim [data-reveal-delay="1"] { transition-delay: 0.04s; }
+  .js-anim [data-reveal-delay="2"] { transition-delay: 0.08s; }
+  .js-anim [data-reveal-delay="3"] { transition-delay: 0.12s; }
+  .js-anim [data-reveal-delay="4"] { transition-delay: 0.16s; }
+  .js-anim [data-reveal-delay="5"] { transition-delay: 0.2s; }
+
+  .site-footer {
+    padding: 32px 18px 22px;
+  }
+
+  .footer-inner {
+    gap: 20px;
+  }
+
+  .footer-top {
+    gap: 20px;
+  }
+
+  .footer-logo {
+    width: 124px;
+  }
+
+  .footer-item {
+    font-size: 14.5px;
+  }
+
+  .coach-profile {
+    gap: 18px;
+  }
+
+  .coach-bio {
+    flex-basis: 100%;
+    gap: 12px;
+  }
+
+  .coach-photo-frame {
+    flex: 0 1 220px;
+    width: 220px;
+    margin: 0 auto;
+  }
+}
+
+/* =========================================================================
+   ACCESSIBILITY: HORMATI PREFERENSI REDUCED MOTION
+   ========================================================================= */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js-anim [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .parallax-media img {
+    top: 0;
+    height: 100%;
+    transform: none !important;
+  }
+
+  .parallax-layer,
+  .parallax-glow {
+    transform: none !important;
+  }
+}
