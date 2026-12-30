@@ -14,6 +14,82 @@
     }
   }
 
+  function initMobileNav() {
+    var nav = document.querySelector(".sticky-nav");
+    var toggle = document.querySelector(".nav-toggle");
+    var menu = document.getElementById("nav-menu");
+    if (!nav || !toggle || !menu) return;
+
+    function setOpen(open) {
+      menu.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Tutup menu navigasi" : "Buka menu navigasi");
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(!menu.classList.contains("is-open"));
+    });
+
+    var links = menu.querySelectorAll("a");
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function () {
+        setOpen(false);
+      });
+    }
+
+    document.addEventListener("click", function (event) {
+      if (menu.classList.contains("is-open") && !nav.contains(event.target)) {
+        setOpen(false);
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menu.classList.contains("is-open")) {
+        setOpen(false);
+      }
+    });
+
+    window.addEventListener("resize", function () {
+      if (window.innerWidth > 860 && menu.classList.contains("is-open")) {
+        setOpen(false);
+      }
+    }, { passive: true });
+  }
+
+  function initTabs() {
+    var groups = document.querySelectorAll("[data-tabs]");
+    for (var g = 0; g < groups.length; g++) {
+      (function (group) {
+        var buttons = group.querySelectorAll("[data-tab-target]");
+        var panels = group.querySelectorAll("[data-tab-panel]");
+        if (!buttons.length || !panels.length) return;
+
+        for (var i = 0; i < buttons.length; i++) {
+          buttons[i].addEventListener("click", function () {
+            var targetId = this.getAttribute("data-tab-target");
+
+            for (var b = 0; b < buttons.length; b++) {
+              var activeBtn = buttons[b] === this;
+              buttons[b].classList.toggle("is-active", activeBtn);
+              buttons[b].setAttribute("aria-selected", activeBtn ? "true" : "false");
+            }
+
+            for (var p = 0; p < panels.length; p++) {
+              var activePanel = panels[p].getAttribute("data-tab-panel") === targetId;
+              panels[p].classList.toggle("is-active", activePanel);
+              if (activePanel) {
+                var hiddenReveals = panels[p].querySelectorAll("[data-reveal]");
+                for (var r = 0; r < hiddenReveals.length; r++) {
+                  hiddenReveals[r].classList.add("is-visible");
+                }
+              }
+            }
+          });
+        }
+      })(groups[g]);
+    }
+  }
+
   function initScrollReveal(revealEls) {
     if (!revealEls.length) return;
 
@@ -135,6 +211,8 @@
 
   function init() {
     var revealEls = document.querySelectorAll("[data-reveal]");
+    initMobileNav();
+    initTabs();
     initScrollReveal(revealEls);
     initParallax(revealEls);
   }
