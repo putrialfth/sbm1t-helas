@@ -2,30 +2,30 @@
 <html lang="id">
 
 <!-- =========================================================================
-     HEAD: METADATA, FONTS & STYLESHEET
+     HEAD: METADATA, FAVICON, FONTS & STYLESHEET
      ========================================================================= -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SBM1T - Sekolah Bisnis Manajemen 1 Triliun</title>
-  <meta name="description" content="Program mentoring untuk owner bisnis yang ingin membangun sistem, tim, dan kontrol agar siap naik level.">
+  <meta name="description" content="Sekolah dan pendampingan bisnis bagi owner serta satu tim perusahaan. Bangun 400 sistem di 4 departemen, bentuk leader, dan rebut kembali waktu Anda.">
   <link rel="icon" type="image/png" sizes="32x32" href="asset/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="asset/favicon-64.png">
   <link rel="shortcut icon" type="image/png" href="asset/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="asset/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Inter:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="asset/style.css">
 </head>
 
 <body>
   <!-- =========================================================================
-       NAVBAR: STICKY HEADER LOGO
+       NAVBAR: STICKY HEADER LOGO & NAVIGASI CEPAT
        ========================================================================= -->
-  <nav class="sticky-nav" style="position:sticky;top:0;z-index:1000;background:#401112;border-bottom:1px solid rgba(255,255,255,0.12);box-shadow:0 2px 10px rgba(0,0,0,0.2);padding:12px 24px">
-    <div style="max-width:1080px;margin:0 auto;display:flex;align-items:center">
-      <a href="#" aria-label="SBM1T" style="display:inline-block;line-height:0">
+  <nav class="sticky-nav" aria-label="Navigasi utama">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#" aria-label="SBM1T - Kembali ke atas">
         <img
           class="sticky-nav-logo"
           src="asset/logo-sbm1t-putih.webp"
@@ -34,38 +34,86 @@
           height="101"
           decoding="async"
           fetchpriority="high"
-          style="width:140px;height:auto;max-width:100%;display:block"
         >
       </a>
+
+      <div class="nav-right">
+        <div id="nav-menu" class="nav-links">
+          <a href="#kurikulum">Kurikulum</a>
+          <a href="#jadwal">Jadwal</a>
+          <a href="#investasi">Investasi</a>
+          <a href="#coach">Mentor</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <a
+          class="nav-cta"
+          data-wa-cta
+          href="https://wa.me/6288985501916?text=Halo%2C%20saya%20tertarik%20untuk%20mengikuti%20program%20SBM1T%20%28Sekolah%20Bisnis%20Manajemen%201%20Triliun%29.%20Mohon%20informasi%20pendaftaran%20dan%20detail%20programnya.%20Terima%20kasih."
+          target="_blank"
+          rel="noopener"
+        >Daftar WA</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Buka menu navigasi"
+        >
+          <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </nav>
 
-  <main style="font-family:Inter,sans-serif;background:#591a1b">
+  <main>
 
     <!-- =========================================================================
-         1. HERO SECTION (PARALLAX DEPTH)
+         1. HERO SECTION (COMPACT & PARALLAX DEPTH)
          ========================================================================= -->
-    <header class="parallax-section hero-section" style="background:#591a1b;color:#fff;padding:24px 24px 0">
+    <header class="parallax-section hero-section">
       <div class="parallax-glow parallax-glow--gold" data-parallax-speed="0.28" data-parallax-anchor="top" aria-hidden="true"></div>
       <div class="parallax-glow parallax-glow--maroon" data-parallax-speed="-0.16" data-parallax-anchor="top" aria-hidden="true"></div>
 
-      <div class="parallax-content" style="max-width:1080px;margin:0 auto">
-        <div class="hero-flex" style="display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end">
-          <div class="parallax-layer hero-copy" data-parallax-speed="0.08" data-parallax-anchor="top" style="flex:1 1 440px;display:flex;flex-direction:column;gap:24px;padding:40px 0 64px">
-            <h1 style="margin:0;font:800 clamp(34px,5vw,56px)/1.12 Montserrat,sans-serif">
-              Bangun tim dan sistem perusahaan Anda
-            </h1>
-            <p style="margin:0;font-size:19px;line-height:1.6;max-width:680px">
-              Sekolah Bisnis Manajemen 1 Triliun: program mentoring untuk owner bisnis yang sudah punya omzet dan ingin membangun sistem, tim, serta kontrol agar siap naik level.
+      <div class="parallax-content hero-wrap">
+        <div class="hero-flex">
+          <div class="parallax-layer hero-copy" data-parallax-speed="0.08" data-parallax-anchor="top">
+            <span class="eyebrow-pill">Untuk Owner yang Ingin Naik Kelas</span>
+            <h1>Bangun Bisnis Besar. Rebut Kembali Waktu Anda.</h1>
+            <p>
+              Bisnis yang semakin besar seharusnya memperbesar peluang Anda, bukan kesibukan Anda. Sekolahkan satu tim perusahaan Anda di SBM1T — bangun sistem, bentuk leader, dan siapkan bisnis naik kelas.
             </p>
+
             <a
+              class="btn-primary"
               data-wa-cta
               href="https://wa.me/6288985501916?text=Halo%2C%20saya%20tertarik%20untuk%20mengikuti%20program%20SBM1T%20%28Sekolah%20Bisnis%20Manajemen%201%20Triliun%29.%20Mohon%20informasi%20pendaftaran%20dan%20detail%20programnya.%20Terima%20kasih."
               target="_blank"
               rel="noopener"
-              style="align-self:flex-start;background:#f5c518;color:#591a1b;padding:16px 28px;border-radius:6px;font:700 17px Montserrat,sans-serif;text-decoration:none"
             >Daftar lewat WhatsApp</a>
-            <div style="font-size:15px">Rp1.500.000 per bulan.</div>
+
+            <div class="hero-metrics">
+              <div class="hero-metric">
+                <strong>400 Sistem</strong>
+                <span>4 departemen</span>
+              </div>
+              <div class="hero-metric">
+                <strong>Owner + Tim</strong>
+                <span>Belajar bersama</span>
+              </div>
+              <div class="hero-metric">
+                <strong>Rp1,5 Juta</strong>
+                <span>SPP / tim / bln</span>
+              </div>
+            </div>
+
+            <p class="hero-disclaimer">
+              1 Triliun adalah orientasi berpikir besar; bukan janji omzet atau valuasi tertentu.
+            </p>
           </div>
 
           <img
@@ -74,285 +122,394 @@
             data-parallax-anchor="top"
             src="asset/coach-fitra.webp"
             srcset="asset/coach-fitra-sm.webp 480w, asset/coach-fitra.webp 720w"
-            sizes="(max-width: 768px) 260px, 360px"
+            sizes="(max-width: 768px) 195px, 320px"
             alt="Coach Fitra Jaya Saleh"
             width="720"
             height="1080"
             decoding="async"
             fetchpriority="high"
-            style="flex:0 1 360px;width:360px;height:auto;max-width:100%;margin:0 auto;display:block"
           >
         </div>
       </div>
     </header>
 
     <!-- =========================================================================
-         2. MASALAH BISNIS (PROBLEM SECTION)
+         VIDEO AJAKAN COACH FITRA (CANGKANG / PLACEHOLDER — SIAP DIISI VIDEO)
          ========================================================================= -->
-    <section class="page-section" style="background:#fff;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Kenapa owner capek, tapi profit tidak naik?
-        </h2>
-        <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:17px;line-height:1.6;max-width:680px">
-          Masalahnya bukan di produk Anda. Masalahnya ada pada cara Anda membangun bisnis.
-        </p>
-
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #b4534b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Semua bertumpu ke owner</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Setiap keputusan menunggu Anda, dan hari-hari habis memadamkan masalah.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #b4534b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Tim tidak bertumbuh</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Tim bekerja, tetapi bingung dan saling lempar tanggung jawab.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #b4534b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Tidak ada sistem</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Semuanya tergantung orang, sehingga stok atau uang mudah bocor.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #b4534b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Omzet naik, capek ikut naik</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Profit tidak terasa di rekening, sementara kekacauan makin besar.
-            </p>
-          </div>
-        </div>
-
-        <p data-reveal style="margin:0;font-size:20px;line-height:1.6;max-width:680px">
-          <strong>Kalau terus dibiarkan, bisnis Anda tidak akan naik level.</strong>
-        </p>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         3. LEVEL PENGUSAHA (4 LEVEL BISNIS)
-         ========================================================================= -->
-    <section class="page-section" style="background:#f9f2ef;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Di level mana Anda berada?
-        </h2>
-
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">1. Pedagang</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              <em>“Saya bekerja untuk mendapatkan uang.”</em><br>
-              Fokus jualan. Waktu terikat.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">2. Juragan</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              <em>“Orang bekerja untuk saya.”</em><br>
-              Fokus orang. Owner masih mengawasi.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">3. Pebisnis</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              <em>“Sistem bekerja untuk bisnis saya.”</em><br>
-              Fokus sistem. Waktu lebih bebas.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">4. Investor</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              <em>“Uang dan aset bekerja untuk saya.”</em><br>
-              Fokus aset. Bisnis dikelola manajemen.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         4. ALUR TRANSFORMASI BISNIS (5 TAHAP PROGRESIF)
-         ========================================================================= -->
-    <section class="page-section" style="background:#fff;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <div style="display:flex;flex-direction:column;gap:12px">
-          <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-            Alur Transformasi Bisnis
-          </h2>
-          <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:17px;line-height:1.6;max-width:680px">
-            Tahapan sistematis mengubah bisnis yang bergantung pada owner menjadi perusahaan mandiri yang siap bertumbuh.
+    <section id="video-ajakan" class="page-section bg-cream">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>Video Ajakan Coach Fitra</span>
+          <h2 class="section-title" data-reveal>Pesan singkat dari Coach Fitra Jaya Saleh</h2>
+          <p class="section-lead" data-reveal data-reveal-delay="1">
+            Tonton penjelasan singkat mengenai mengapa membangun sistem dan tim menjadi langkah penting agar bisnis naik kelas.
           </p>
         </div>
 
-        <div class="flow-list">
-          <!-- Tahap 01 -->
-          <div class="flow-step card-anim" data-reveal data-reveal-delay="1" style="--step-accent:#7b6664">
-            <div class="flow-num">01</div>
-            <div class="flow-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="7" r="3"/>
-                <path d="M7 20v-2a5 5 0 0 1 10 0v2"/>
-                <path d="M4 11l3-1M20 11l-3-1M5 6l2 2M19 6l-2 2"/>
+        <div class="video-shell" data-reveal="scale">
+          <!-- CATATAN: Video ajakan coach fitra (ganti blok .video-placeholder di bawah dengan <video> atau <iframe> YouTube saat video sudah siap)
+          <video controls preload="metadata" poster="asset/foto-peserta.webp">
+            <source src="asset/video-ajakan-coach-fitra.mp4" type="video/mp4">
+          </video>
+          -->
+          <div class="video-placeholder">
+            <div class="video-play-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="8,5 20,12 8,19"/>
               </svg>
             </div>
-            <p class="flow-text">Dari bisnis yang serba bergantung pada pemilik</p>
-          </div>
-
-          <div class="flow-arrow" data-reveal data-reveal-delay="1" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 4v14M7 13l5 5 5-5"/>
-            </svg>
-          </div>
-
-          <!-- Tahap 02 -->
-          <div class="flow-step card-anim" data-reveal data-reveal-delay="2" style="--step-accent:#6f3533">
-            <div class="flow-num">02</div>
-            <div class="flow-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="9" cy="9" r="3"/>
-                <path d="M9 4v2M9 12v2M4 9h2M12 9h2M5.5 5.5l1.4 1.4M11.1 11.1l1.4 1.4M12.5 5.5l-1.4 1.4M6.9 11.1l-1.4 1.4"/>
-                <rect x="14" y="14" width="6" height="6" rx="1.5"/>
-                <path d="M14 17h-3a2 2 0 0 1-2-2v-1"/>
-              </svg>
-            </div>
-            <p class="flow-text">Menjadi bisnis yang memiliki sistem</p>
-          </div>
-
-          <div class="flow-arrow" data-reveal data-reveal-delay="2" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 4v14M7 13l5 5 5-5"/>
-            </svg>
-          </div>
-
-          <!-- Tahap 03 -->
-          <div class="flow-step card-anim" data-reveal data-reveal-delay="3" style="--step-accent:#591a1b">
-            <div class="flow-num">03</div>
-            <div class="flow-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="2.5"/>
-                <circle cx="6.5" cy="10" r="2"/>
-                <circle cx="17.5" cy="10" r="2"/>
-                <path d="M8.5 19v-1.5a3.5 3.5 0 0 1 7 0V19"/>
-                <path d="M3.5 19v-1a3 3 0 0 1 4-2.8"/>
-                <path d="M20.5 19v-1a3 3 0 0 0-4-2.8"/>
-              </svg>
-            </div>
-            <p class="flow-text">Memiliki tim yang menjalankan sistem</p>
-          </div>
-
-          <div class="flow-arrow" data-reveal data-reveal-delay="3" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 4v14M7 13l5 5 5-5"/>
-            </svg>
-          </div>
-
-          <!-- Tahap 04 -->
-          <div class="flow-step card-anim" data-reveal data-reveal-delay="4" style="--step-accent:#b85b1b">
-            <div class="flow-num">04</div>
-            <div class="flow-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="9.5" cy="7.5" r="3"/>
-                <path d="M4 19.5v-1.5a5 5 0 0 1 8.5-3.5"/>
-                <path d="M17 11l3 1.3v2.7c0 2.1-1.3 3.8-3 4.5-1.7-.7-3-2.4-3-4.5v-2.7L17 11z"/>
-                <path d="M15.8 15.2l.9.9 1.8-1.9"/>
-              </svg>
-            </div>
-            <p class="flow-text">Memiliki leader dan manager yang bertanggung jawab</p>
-          </div>
-
-          <div class="flow-arrow" data-reveal data-reveal-delay="4" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 4v14M7 13l5 5 5-5"/>
-            </svg>
-          </div>
-
-          <!-- Tahap 05 -->
-          <div class="flow-step flow-step--final card-anim" data-reveal data-reveal-delay="5">
-            <div class="flow-num">05</div>
-            <div class="flow-icon" aria-hidden="true">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 20h18"/>
-                <path d="M5 20v-7h4v7M11 20v-10h4v10M17 20v-13h4v13"/>
-                <path d="M4 10l5-4 4 2 6-5"/>
-                <path d="M16 3h3v3"/>
-              </svg>
-            </div>
-            <p class="flow-text">Menuju perusahaan yang lebih mandiri dan siap bertumbuh</p>
+            <strong>Video ajakan coach fitra</strong>
+            <span>Slot video ajakan Coach Fitra (rasio 16:9). Siap diisi file MP4 lokal maupun embed YouTube saat video selesai diproduksi.</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         5. KURIKULUM: EMPAT SISTEM YANG ANDA BANGUN
+         2. TANDA BISNIS PERLU BERUBAH & BIAYA MENUNDA (BAB 1 & 2)
          ========================================================================= -->
-    <section class="parallax-section page-section" style="background:#591a1b;color:#fff;padding:72px 24px">
+    <section class="page-section bg-white">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>Tanda Bisnis Perlu Berubah</span>
+          <h2 class="section-title" data-reveal>Bisnis tumbuh. Tapi hidup Anda tidak?</h2>
+          <p class="section-lead" data-reveal data-reveal-delay="1">
+            Anda bekerja keras untuk memiliki perusahaan. Jangan sampai justru perusahaan yang memiliki seluruh waktu Anda.
+          </p>
+        </div>
+
+        <div class="symptom-grid">
+          <div class="symptom-card" data-reveal data-reveal-delay="1">
+            <h3>1. Uang masuk terus.</h3>
+            <p>Tapi Anda belum benar-benar tahu berapa keuntungan yang tersisa.</p>
+          </div>
+
+          <div class="symptom-card" data-reveal data-reveal-delay="2">
+            <h3>2. Karyawan bertambah.</h3>
+            <p>Tapi setiap keputusan penting masih harus menunggu Anda.</p>
+          </div>
+
+          <div class="symptom-card" data-reveal data-reveal-delay="3">
+            <h3>3. Order datang dan pergi.</h3>
+            <p>Tapi bisnis selalu khawatir mencari pelanggan berikutnya.</p>
+          </div>
+
+          <div class="symptom-card" data-reveal data-reveal-delay="4">
+            <h3>4. Sudah ingin buka cabang.</h3>
+            <p>Tapi cabang yang ada belum sanggup berjalan tanpa pengawasan Anda.</p>
+          </div>
+
+          <div class="symptom-card" data-reveal data-reveal-delay="5">
+            <h3>5. Hari Anda penuh kesibukan.</h3>
+            <p>Tapi waktu bersama keluarga dan menikmati hidup terus tertunda.</p>
+          </div>
+        </div>
+
+        <div class="cost-box">
+          <div class="section-header">
+            <h3 style="margin:0;font:800 18px/1.25 Montserrat,sans-serif" data-reveal>
+              Berapa harga yang Anda bayar untuk tidak berubah?
+            </h3>
+            <span class="swipe-hint">Geser ke samping untuk melihat 3 ilustrasi &rarr;</span>
+          </div>
+
+          <div class="card-grid--three mobile-swipe">
+            <div class="cost-card card-anim" data-reveal data-reveal-delay="1">
+              <div class="cost-stat">
+                <strong>20 JAM</strong>
+                <span>Owner / 4 Pekan</span>
+              </div>
+              <div class="cost-body">
+                <p>5 jam/pekan habis mengulang instruksi atau kerjaan yang bisa didelegasikan = 20 jam terpakai.</p>
+                <p class="cost-takeaway">Waktu untuk strategi &amp; keluarga.</p>
+              </div>
+            </div>
+
+            <div class="cost-card card-anim" data-reveal data-reveal-delay="2">
+              <div class="cost-stat">
+                <strong>Rp3 JUTA</strong>
+                <span>Kebocoran / Bln</span>
+              </div>
+              <div class="cost-body">
+                <p>Omzet Rp300 juta/bln dengan kebocoran biaya 1% saja sudah bernilai Rp3 juta/bln.</p>
+                <p class="cost-takeaway">Uang yang layak dikendalikan.</p>
+              </div>
+            </div>
+
+            <div class="cost-card card-anim" data-reveal data-reveal-delay="3">
+              <div class="cost-stat">
+                <strong>Rp1 JUTA</strong>
+                <span>Omzet Terlewat</span>
+              </div>
+              <div class="cost-body">
+                <p>10 prospek tak di-follow-up (closing 20% &times; Rp500 rb) = potensi Rp1 juta terlewat.</p>
+                <p class="cost-takeaway">Peluang yang perlu dikelola.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-strip" data-reveal>
+            Bandingkan dengan <strong>SPP hanya Rp1,5 juta/tim/bulan</strong>. Angka di atas ilustrasi, bukan janji hasil atau taksiran bisnis Anda.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. LEVEL PENGUSAHA & ALUR TRANSFORMASI BISNIS (RINGKAS DALAM 2 TAB)
+         ========================================================================= -->
+    <section class="page-section bg-cream">
+      <div class="section-inner" data-tabs>
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>Peta Naik Kelas</span>
+          <h2 class="section-title" data-reveal>Di level mana Anda sekarang, dan ke mana arahnya?</h2>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Peta transformasi bisnis" data-reveal>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="tab-alur">
+            Alur Transformasi (5 Tahap)
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-level">
+            4 Level Pengusaha
+          </button>
+        </div>
+
+        <!-- Tab 1: Alur Transformasi Bisnis -->
+        <div class="tab-panel is-active" role="tabpanel" data-tab-panel="tab-alur">
+          <div class="flow-list">
+            <div class="flow-step card-anim" data-reveal data-reveal-delay="1" style="--step-accent:#7b6664">
+              <div class="flow-num">01</div>
+              <div class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="7" r="3"/>
+                  <path d="M7 20v-2a5 5 0 0 1 10 0v2"/>
+                  <path d="M4 11l3-1M20 11l-3-1M5 6l2 2M19 6l-2 2"/>
+                </svg>
+              </div>
+              <p class="flow-text">Dari bisnis yang serba bergantung pada pemilik</p>
+            </div>
+
+            <div class="flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v14M7 13l5 5 5-5"/>
+              </svg>
+            </div>
+
+            <div class="flow-step card-anim" data-reveal data-reveal-delay="2" style="--step-accent:#6f3533">
+              <div class="flow-num">02</div>
+              <div class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="9" r="3"/>
+                  <path d="M9 4v2M9 12v2M4 9h2M12 9h2M5.5 5.5l1.4 1.4M11.1 11.1l1.4 1.4M12.5 5.5l-1.4 1.4M6.9 11.1l-1.4 1.4"/>
+                  <rect x="14" y="14" width="6" height="6" rx="1.5"/>
+                  <path d="M14 17h-3a2 2 0 0 1-2-2v-1"/>
+                </svg>
+              </div>
+              <p class="flow-text">Menjadi bisnis yang memiliki sistem</p>
+            </div>
+
+            <div class="flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v14M7 13l5 5 5-5"/>
+              </svg>
+            </div>
+
+            <div class="flow-step card-anim" data-reveal data-reveal-delay="3" style="--step-accent:#591a1b">
+              <div class="flow-num">03</div>
+              <div class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="2.5"/>
+                  <circle cx="6.5" cy="10" r="2"/>
+                  <circle cx="17.5" cy="10" r="2"/>
+                  <path d="M8.5 19v-1.5a3.5 3.5 0 0 1 7 0V19"/>
+                  <path d="M3.5 19v-1a3 3 0 0 1 4-2.8"/>
+                  <path d="M20.5 19v-1a3 3 0 0 0-4-2.8"/>
+                </svg>
+              </div>
+              <p class="flow-text">Memiliki tim yang menjalankan sistem</p>
+            </div>
+
+            <div class="flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v14M7 13l5 5 5-5"/>
+              </svg>
+            </div>
+
+            <div class="flow-step card-anim" data-reveal data-reveal-delay="4" style="--step-accent:#b85b1b">
+              <div class="flow-num">04</div>
+              <div class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9.5" cy="7.5" r="3"/>
+                  <path d="M4 19.5v-1.5a5 5 0 0 1 8.5-3.5"/>
+                  <path d="M17 11l3 1.3v2.7c0 2.1-1.3 3.8-3 4.5-1.7-.7-3-2.4-3-4.5v-2.7L17 11z"/>
+                  <path d="M15.8 15.2l.9.9 1.8-1.9"/>
+                </svg>
+              </div>
+              <p class="flow-text">Memiliki leader dan manager yang bertanggung jawab</p>
+            </div>
+
+            <div class="flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v14M7 13l5 5 5-5"/>
+              </svg>
+            </div>
+
+            <div class="flow-step flow-step--final card-anim" data-reveal data-reveal-delay="5">
+              <div class="flow-num">05</div>
+              <div class="flow-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 20h18"/>
+                  <path d="M5 20v-7h4v7M11 20v-10h4v10M17 20v-13h4v13"/>
+                  <path d="M4 10l5-4 4 2 6-5"/>
+                  <path d="M16 3h3v3"/>
+                </svg>
+              </div>
+              <p class="flow-text">Menuju perusahaan yang lebih mandiri dan siap bertumbuh</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: 4 Level Pengusaha -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="tab-level">
+          <div class="card-grid">
+            <div class="card-base card-anim">
+              <h3>1. Pedagang</h3>
+              <p><em>“Saya bekerja untuk uang.”</em><br>Fokus jualan. Waktu terikat.</p>
+            </div>
+
+            <div class="card-base card-anim">
+              <h3>2. Juragan</h3>
+              <p><em>“Orang bekerja untuk saya.”</em><br>Owner masih mengawasi.</p>
+            </div>
+
+            <div class="card-base card-anim">
+              <h3>3. Pebisnis</h3>
+              <p><em>“Sistem bekerja untuk bisnis saya.”</em><br>Fokus sistem. Waktu lebih bebas.</p>
+            </div>
+
+            <div class="card-base card-anim">
+              <h3>4. Investor</h3>
+              <p><em>“Uang &amp; aset bekerja untuk saya.”</em><br>Bisnis dikelola manajemen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         4. KURIKULUM: 4 MESIN BISNIS & 400 SISTEM (TAB INTERAKTIF + 4 PEMBEDA)
+         ========================================================================= -->
+    <section id="kurikulum" class="parallax-section page-section bg-maroon">
       <div class="parallax-glow parallax-glow--gold" data-parallax-speed="-0.18" aria-hidden="true"></div>
 
-      <div class="parallax-content section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Empat sistem yang Anda bangun
-        </h2>
-        <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:17px;line-height:1.6;max-width:680px">
-          Ini bukan teori. Ini sistem yang dipakai di bisnis nyata.
-        </p>
+      <div class="parallax-content section-inner" data-tabs>
+        <div class="section-header">
+          <span class="eyebrow-pill" data-reveal>Empat Mesin Pertumbuhan</span>
+          <h2 class="section-title" data-reveal>4 departemen. 400 sistem untuk naik kelas.</h2>
+          <p class="section-lead" data-reveal data-reveal-delay="1">
+            Masing-masing departemen memiliki 100 poin sistem dengan 5 tingkat kematangan. Pilih departemen di bawah untuk melihat rinciannya:
+          </p>
+        </div>
 
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">HRD Mastery</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Agar tidak salah rekrut dan tim bisa jalan sendiri.
-            </p>
+        <div class="tabs-bar" role="tablist" aria-label="Kurikulum 4 departemen" data-reveal>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="dept-hrd">HRD</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="dept-sales">Sales &amp; Marketing</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="dept-keu">Keuangan</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="dept-ops">Operasional</button>
+        </div>
+
+        <div class="tab-panel is-active" role="tabpanel" data-tab-panel="dept-hrd" data-reveal>
+          <div class="system-card">
+            <div class="system-meta">
+              <span class="system-dept">01. Departemen HRD</span>
+              <span class="system-badge">100 Sistem</span>
+            </div>
+            <h3>Punya tim yang dapat dipercaya</h3>
+            <p>Struktur organisasi, pembagian tugas, rekrutmen, KPI, penggajian, pengembangan leader, dan rencana karier.</p>
+            <div class="system-shift">Dari karyawan menunggu perintah, menuju tim yang bertanggung jawab.</div>
           </div>
+        </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Keuangan</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Agar uang terkontrol dan kebocoran terlihat.
-            </p>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="dept-sales">
+          <div class="system-card">
+            <div class="system-meta">
+              <span class="system-dept">02. Departemen Sales &amp; Marketing</span>
+              <span class="system-badge">100 Sistem</span>
+            </div>
+            <h3>Punya mesin pencari pelanggan</h3>
+            <p>Target sales, database prospek, follow-up, CRM, repeat order, kampanye, dan laporan konversi.</p>
+            <div class="system-shift">Dari menunggu order, menuju penjualan yang lebih terarah.</div>
           </div>
+        </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Sales &amp; Marketing</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Agar ada SOP yang mengunci prospek sampai closing.
-            </p>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="dept-keu">
+          <div class="system-card">
+            <div class="system-meta">
+              <span class="system-dept">03. Departemen Keuangan</span>
+              <span class="system-badge">100 Sistem</span>
+            </div>
+            <h3>Tahu uang Anda ke mana</h3>
+            <p>Laporan laba-rugi, arus kas, anggaran, harga pokok, piutang, kontrol biaya, dan dashboard keuangan.</p>
+            <div class="system-shift">Dari omzet besar tanpa arah, menuju profit dan kas lebih terkendali.</div>
           </div>
+        </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Operasional</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Agar bisnis bisa diduplikasi tanpa bergantung pada owner.
-            </p>
+        <div class="tab-panel" role="tabpanel" data-tab-panel="dept-ops">
+          <div class="system-card">
+            <div class="system-meta">
+              <span class="system-dept">04. Departemen Operasional</span>
+              <span class="system-badge">100 Sistem</span>
+            </div>
+            <h3>Bangun usaha yang bisa direplikasi</h3>
+            <p>SOP, standar mutu, kontrol stok, alur kerja, produktivitas, pengawasan, dan panduan replikasi cabang.</p>
+            <div class="system-shift">Dari bisnis bergantung owner, menuju perusahaan siap bertumbuh.</div>
+          </div>
+        </div>
+
+        <div class="pillar-grid">
+          <div class="pillar-card" data-reveal data-reveal-delay="1">
+            <span>Owner + Tim</span>
+            <strong>Tidak sendirian</strong>
+            <p>Ajak calon leader &amp; PIC tumbuh bersama Anda.</p>
+          </div>
+          <div class="pillar-card" data-reveal data-reveal-delay="2">
+            <span>Belajar + Action</span>
+            <strong>Bukan teori</strong>
+            <p>Terapkan langsung ke bisnis, bawa hasilnya ke kelas.</p>
+          </div>
+          <div class="pillar-card" data-reveal data-reveal-delay="3">
+            <span>Mentor + Komunitas</span>
+            <strong>Lingkungan nyata</strong>
+            <p>Diskusi kasus bisnis lain &amp; arahan praktisi.</p>
+          </div>
+          <div class="pillar-card" data-reveal data-reveal-delay="4">
+            <span>Sistem Rolling</span>
+            <strong>Mulai kapan saja</strong>
+            <p>Setiap Selasa, hybrid + rekaman tanpa tunggu batch.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         6. MANFAAT PROGRAM (YANG ANDA DAPATKAN + PARALLAX PHOTO WINDOW)
+         5. FORMASI 1 TIM & DOKUMENTASI KELAS (BAB 6)
          ========================================================================= -->
-    <section class="page-section" style="background:#fff;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Yang Anda dapatkan
-        </h2>
+    <section class="page-section bg-white">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>Formasi Satu Tim</span>
+          <h2 class="section-title" data-reveal>Satu perusahaan, satu tim yang belajar.</h2>
+          <p class="section-lead" data-reveal data-reveal-delay="1">
+            SPP Rp1,5 juta/bulan berlaku untuk satu tim (5–6 orang atau lebih), bukan per orang.
+          </p>
+        </div>
 
         <div class="parallax-media" data-reveal="scale">
           <img
             data-parallax-img
             src="asset/foto-peserta.webp"
             srcset="asset/foto-peserta-sm.webp 768w, asset/foto-peserta.webp 1400w"
-            sizes="(max-width: 768px) 100vw, 1080px"
+            sizes="(max-width: 768px) 100vw, 1040px"
             alt="Peserta kelas bisnis bersama Coach Fitra"
             width="1400"
             height="1050"
@@ -361,94 +518,277 @@
           >
         </div>
 
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Mentoring bisnis</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Diajarkan langkah demi langkah.
-            </p>
+        <div class="team-grid">
+          <div class="team-card card-anim" data-reveal data-reveal-delay="1">
+            <h3>Owner &amp; Pasangan</h3>
+            <p>Owner aktif hadir; jika couplepreneur, pasangan dianjurkan ikut.</p>
           </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Sistem siap pakai</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Template dan SOP yang bisa langsung disalin.
-            </p>
+          <div class="team-card card-anim" data-reveal data-reveal-delay="2">
+            <h3>PIC HRD</h3>
+            <p>Membentuk tim produktif, KPI, dan calon pemimpin.</p>
           </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Komunitas bisnis</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Jejaring dengan owner yang sefrekuensi.
-            </p>
+          <div class="team-card card-anim" data-reveal data-reveal-delay="3">
+            <h3>PIC Sales &amp; CRM</h3>
+            <p>Proses cari prospek, follow-up, closing, dan retensi.</p>
           </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Evaluasi berkala</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Bisnis Anda diaudit agar tidak melenceng.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================================
-         7. INVESTASI & PERBANDINGAN
-         ========================================================================= -->
-    <section class="page-section" style="background:#f9f2ef;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Investasi Rp1.500.000 per bulan
-        </h2>
-        <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:17px;line-height:1.6;max-width:680px">
-          Setara Rp50.000 per hari, kurang lebih harga ngopi dan camilan. Satu kesalahan rekrut atau satu kebocoran stok bisa jauh lebih mahal.
-        </p>
-
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #c9aaa6;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Konsultan bisnis</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Rp10–50 juta. Sangat mahal dan owner cenderung pasif.
-            </p>
+          <div class="team-card card-anim" data-reveal data-reveal-delay="1">
+            <h3>PIC Keuangan</h3>
+            <p>Baca laporan, jaga laba, kontrol biaya &amp; arus kas.</p>
           </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #c9aaa6;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Trial &amp; error</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Waktu dan uang habis, berisiko stres dan bangkrut.
-            </p>
+          <div class="team-card card-anim" data-reveal data-reveal-delay="2">
+            <h3>PIC Operasional</h3>
+            <p>Standar layanan, SOP, mutu, dan kontrol kerja konsisten.</p>
           </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #c9aaa6;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Kursus biasa</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Teori saja, tanpa pendampingan implementasi.
-            </p>
-          </div>
-
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #f5c518;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">SBM1T</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              <strong>Rp1,5 juta per bulan. Dibimbing sampai jadi sistem nyata.</strong>
-            </p>
+          <div class="team-card team-card--highlight card-anim" data-reveal data-reveal-delay="3">
+            <h3>Seluruh Karyawan</h3>
+            <p>Selasa pekan ke-3: Kelas Karakter (disiplin, inisiatif &amp; budaya kerja).</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         8. PROFIL COACH
+         6. TEKNIS BELAJAR & CARA KERJA / BOS BOOK (2 TAB RINGKAS — BAB 7 & 8)
          ========================================================================= -->
-    <section class="page-section" style="background:#fff;color:#591a1b;padding:72px 24px">
-      <div class="section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+    <section id="jadwal" class="page-section bg-cream">
+      <div class="section-inner" data-tabs>
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>Teknis &amp; Sistem Implementasi</span>
+          <h2 class="section-title" data-reveal>Belajar setiap Selasa. Ubah bisnis secara terukur.</h2>
+        </div>
+
+        <div class="mode-strip" data-reveal>
+          <div class="mode-item">
+            <strong>HYBRID</strong>
+            <span>Tatap muka + Zoom</span>
+          </div>
+          <div class="mode-item">
+            <strong>ROLLING</strong>
+            <span>Masuk kapan saja</span>
+          </div>
+          <div class="mode-item">
+            <strong>REKAMAN</strong>
+            <span>Ulang tiap sesi</span>
+          </div>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Jadwal dan cara kerja" data-reveal>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="tab-jadwal">
+            Jadwal 4 Pekan
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="tab-bos">
+            Audit 400 Sistem &amp; BOS Book
+          </button>
+        </div>
+
+        <!-- Tab 1: Jadwal 4 Pekan -->
+        <div class="tab-panel is-active" role="tabpanel" data-tab-panel="tab-jadwal">
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div class="schedule-grid">
+              <div class="week-card card-anim" data-reveal data-reveal-delay="1">
+                <div class="week-head">
+                  <strong>Pekan 1</strong>
+                  <span>08.30–16.00 WIB</span>
+                </div>
+                <div class="week-body">
+                  Materi 4 departemen (1,5 jam/bidang). Owner &amp; PIC hadir sesuai sesi.
+                </div>
+              </div>
+
+              <div class="week-card card-anim" data-reveal data-reveal-delay="2">
+                <div class="week-head">
+                  <strong>Pekan 2</strong>
+                  <span>08.30–16.00 WIB</span>
+                </div>
+                <div class="week-body">
+                  Pendalaman 4 departemen (1,5 jam/bidang) + penugasan PR implementasi.
+                </div>
+              </div>
+
+              <div class="week-card card-anim" data-reveal data-reveal-delay="3">
+                <div class="week-head">
+                  <strong>Pekan 3</strong>
+                  <span>09.00–12.00 WIB</span>
+                </div>
+                <div class="week-body">
+                  <strong>Kelas Karakter</strong> (1 buku, 1 perilaku dilatih 30 hari) untuk seluruh karyawan.
+                </div>
+              </div>
+
+              <div class="week-card card-anim" data-reveal data-reveal-delay="4">
+                <div class="week-head">
+                  <strong>Pekan 4</strong>
+                  <span>Sesuai info</span>
+                </div>
+                <div class="week-body">
+                  Presentasi PR 2 perusahaan terpilih + bedah kendala &amp; solusi bersama Coach.
+                </div>
+              </div>
+            </div>
+
+            <div class="info-strip">
+              <strong>Ritme luar kelas:</strong> Rabu rapat internal 30–60 menit &rarr; Kamis–Jumat jalankan PR &rarr; Senin lapor progres di grup WA &amp; unggah PR.
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Cara Kerja & BOS Book -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="tab-bos">
+          <div class="method-grid">
+            <div class="method-card card-anim">
+              <span class="method-step">Tahap 1</span>
+              <h3>Diagnosis &amp; Prioritas</h3>
+              <p>Audit 400 sistem (100/departemen), tentukan 10 prioritas &amp; rencana aksi 90 hari.</p>
+              <span class="method-foot">Tahu apa yang dibenahi dulu.</span>
+            </div>
+
+            <div class="method-card card-anim">
+              <span class="method-step">Tahap 2</span>
+              <h3>Belajar &rarr; Jalankan PR</h3>
+              <p>Tiap materi punya PR nyata (misal kontrol kas kecil + bukti transaksi).</p>
+              <span class="method-foot">Bukan sekadar template.</span>
+            </div>
+
+            <div class="method-card card-anim">
+              <span class="method-step">Tahap 3</span>
+              <h3>Skoring 0–1–2</h3>
+              <p>Evaluasi bulanan &amp; review Coach tiap 3 bulan untuk pantau konsistensi.</p>
+              <span class="method-foot">Target minimal 75% per departemen.</span>
+            </div>
+
+            <div class="method-card card-anim">
+              <span class="method-step">Tahap 4</span>
+              <h3>Output: BOS Book</h3>
+              <p>Business Operating System Book: struktur, SOP, bukti penerapan &amp; roadmap.</p>
+              <span class="method-foot">Perusahaan punya buku sistem sendiri.</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px" data-reveal>
+          <p class="section-note" style="max-width:580px">
+            Dari operator menjadi CEO. Arah transformasi bukan jaminan hasil; kemajuan ditentukan komitmen dan penerapan tim.
+          </p>
+          <a
+            class="btn-dark"
+            data-wa-cta
+            href="https://wa.me/6288985501916?text=Halo%2C%20saya%20tertarik%20untuk%20mengikuti%20program%20SBM1T%20%28Sekolah%20Bisnis%20Manajemen%201%20Triliun%29.%20Mohon%20informasi%20pendaftaran%20dan%20detail%20programnya.%20Terima%20kasih."
+            target="_blank"
+            rel="noopener"
+          >Konsultasi Profil Bisnis via WA</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         7. INVESTASI PER TIM, SIMULASI, KUALIFIKASI & ALUR DAFTAR (BAB 13)
+         ========================================================================= -->
+    <section id="investasi" class="parallax-section page-section bg-maroon">
+      <div class="parallax-glow parallax-glow--maroon" data-parallax-speed="0.16" aria-hidden="true"></div>
+
+      <div class="parallax-content section-inner">
+        <div class="section-header">
+          <span class="eyebrow-pill" data-reveal>SPP &amp; Pendaftaran</span>
+          <h2 class="section-title" data-reveal>Sekolahkan satu tim. Bukan hanya diri Anda.</h2>
+        </div>
+
+        <div class="price-hero-card" data-reveal="scale">
+          <span class="price-label">Investasi Pendidikan Untuk Satu Tim Perusahaan</span>
+          <div class="price-row">
+            <span class="price-amount">Rp1.500.000 <small style="font-size:0.46em;font-weight:700">/ bulan</small></span>
+            <span class="price-sub">BUKAN PER ORANG</span>
+          </div>
+          <hr class="price-divider">
+          <div class="price-reg">
+            <span>Biaya Pendaftaran Awal</span>
+            <span>Rp500.000</span>
+          </div>
+          <p style="margin:0;font-size:13.5px;line-height:1.5">
+            Owner + pasangan + para PIC/leader (5–6 orang atau lebih) belajar bersama dalam satu SPP tim.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <div class="split-card" data-reveal data-reveal-delay="1">
+            <span>5 orang</span>
+            <strong>Rp300 rb</strong>
+            <small>/ org / bln</small>
+          </div>
+          <div class="split-card" data-reveal data-reveal-delay="2">
+            <span>6 orang</span>
+            <strong>Rp250 rb</strong>
+            <small>/ org / bln</small>
+          </div>
+          <div class="split-card" data-reveal data-reveal-delay="3">
+            <span>8 orang</span>
+            <strong>Rp187,5 rb</strong>
+            <small>/ org / bln</small>
+          </div>
+          <div class="split-card" data-reveal data-reveal-delay="4">
+            <span>10 orang</span>
+            <strong>Rp150 rb</strong>
+            <small>/ org / bln</small>
+          </div>
+        </div>
+
+        <div class="card-grid">
+          <div class="card-base card-base--muted card-anim" data-reveal data-reveal-delay="1">
+            <h3>Konsultan</h3>
+            <p>Rp10–50 juta. Mahal &amp; owner cenderung pasif.</p>
+          </div>
+          <div class="card-base card-base--muted card-anim" data-reveal data-reveal-delay="2">
+            <h3>Trial &amp; error</h3>
+            <p>Waktu &amp; uang habis, kebocoran berulang.</p>
+          </div>
+          <div class="card-base card-base--muted card-anim" data-reveal data-reveal-delay="3">
+            <h3>Kursus biasa</h3>
+            <p>Teori sendiri tanpa pendampingan tim.</p>
+          </div>
+          <div class="card-base card-base--gold card-anim" data-reveal data-reveal-delay="4">
+            <h3>SBM1T</h3>
+            <p><strong>Rp1,5 jt/bln per tim. Dibimbing jadi sistem nyata.</strong></p>
+          </div>
+        </div>
+
+        <div class="qualify-box" data-reveal>
+          <h3>Apakah bisnis Anda siap?</h3>
+          <p>
+            <strong>Profil ideal:</strong> omzet &gt;Rp200 jt/bln, bisnis &gt;3 th, karyawan &ge;10. Omzet Rp100–200 jt/bln dapat berkonsultasi dulu.
+          </p>
+          <div class="steps-strip">
+            <span class="step-chip">1. Hubungi Admin</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-chip">2. Konsultasi</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-chip">3. Daftar &amp; Bayar</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-chip">4. Siapkan Tim</span>
+            <span class="step-sep">&rarr;</span>
+            <span class="step-chip">5. Masuk Kelas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         8. PROFIL COACH, REKAM JEJAK, KISAH NYATA & 7 INDUSTRI (3 TAB RINGKAS)
+         ========================================================================= -->
+    <section id="coach" class="page-section bg-white">
+      <div class="section-inner" data-tabs>
         <div class="coach-profile">
           <div class="coach-bio">
-            <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-              Coach Fitra Jaya Saleh
-            </h2>
-            <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:17px;line-height:1.6;max-width:680px">
-              Trainer bisnis nasional, business coach, dan konsultan manajemen. Berfokus membantu pengusaha mengembangkan bisnis dan memiliki sistem agar tidak bergantung pada owner. Ratusan perusahaan telah menggunakan jasa konsultasinya.
+            <span class="eyebrow-label" data-reveal>Mengenal Mentor</span>
+            <h2 class="section-title" data-reveal>Coach Fitra Jaya Saleh</h2>
+            <p class="section-lead" data-reveal data-reveal-delay="1">
+              Praktisi manajemen, trainer bisnis nasional, dan business coach yang telah membina ribuan pengusaha lintas industri untuk membangun sistem dan leader.
+            </p>
+            <p style="margin:0;font-size:13.5px;font-weight:700;color:#591a1b" data-reveal data-reveal-delay="2">
+              Instagram: @fitra.saleh_hehanussa
             </p>
           </div>
 
@@ -464,66 +804,201 @@
           </div>
         </div>
 
-        <div class="card-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px">
-          <div class="card-anim" data-reveal data-reveal-delay="1" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Raihan Shop</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Fashion, 2016–2020. Omzet miliaran, mengelola 25.000 reseller.
-            </p>
-          </div>
+        <div class="tabs-bar" role="tablist" aria-label="Bukti dan cakupan program" data-reveal>
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="coach-track">
+            Jejak &amp; Liputan
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="coach-stories">
+            3 Kisah Nyata
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="coach-industries">
+            7 Sektor Industri
+          </button>
+        </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="2" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Helas Corp</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Jasa, 2020–sekarang. Omzet Rp200 juta per bulan.
-            </p>
-          </div>
+        <!-- Tab 1: Jejak Pengalaman & Dokumentasi -->
+        <div class="tab-panel is-active" role="tabpanel" data-tab-panel="coach-track">
+          <div style="display:flex;flex-direction:column;gap:14px">
+            <div class="track-grid">
+              <div class="track-item"><strong>Presiden Mahasiswa</strong><span>FE UNS</span></div>
+              <div class="track-item"><strong>Beasiswa Ikatan Dinas</strong><span>BUMN</span></div>
+              <div class="track-item"><strong>Manager Adm. Proyek</strong><span>PT PP</span></div>
+              <div class="track-item"><strong>Direktur Operasional</strong><span>Grahadi Group Solo</span></div>
+              <div class="track-item"><strong>CEO</strong><span>CV Firdaus Ada Utama</span></div>
+              <div class="track-item"><strong>Managing Director</strong><span>Ekles Group</span></div>
+              <div class="track-item"><strong>General Manager</strong><span>Justmine</span></div>
+              <div class="track-item"><strong>CEO</strong><span>Helas Corp</span></div>
+            </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="3" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">Helas Aesthetic Clinic</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Kecantikan, 2026. Omzet ratusan juta.
-            </p>
+            <span class="swipe-hint">Geser ke samping untuk melihat dokumentasi &rarr;</span>
+            <div class="card-grid--three mobile-swipe">
+              <div class="media-card">
+                <span class="media-tag">TDA Blitar &bull; Sep 2026</span>
+                <p>Kopdar pembentukan manager &amp; sistem manajemen; kapasitas 50 peserta terlampaui.</p>
+                <span class="media-src">TDA di Kumparan, 27 Sep 2026</span>
+              </div>
+              <div class="media-card">
+                <span class="media-tag">DT Peduli &bull; Jul 2025</span>
+                <p>Pembicara utama upgrading MPZ Solo Raya untuk pengembangan tim &amp; fundraising.</p>
+                <span class="media-src">DT Peduli Solo Raya, 24 Jul 2025</span>
+              </div>
+              <div class="media-card">
+                <span class="media-tag">PLN UP3 Kediri &bull; Nov 2023</span>
+                <p>Narasumber seminar optimalisasi bisnis di era digitalisasi bersama pelaku usaha.</p>
+                <span class="media-src">Radar Kediri, 22 Nov 2023</span>
+              </div>
+            </div>
           </div>
+        </div>
 
-          <div class="card-anim" data-reveal data-reveal-delay="4" style="background:#fff;color:#591a1b;border-top:5px solid #591a1b;padding:24px;display:flex;flex-direction:column;gap:10px">
-            <h3 style="margin:0;font:700 20px/1.3 Montserrat,sans-serif">PT Senduk Internasional</h3>
-            <p style="margin:0;font-size:16px;line-height:1.6;max-width:680px">
-              Manager Direktur, bidang kecantikan, 2025.
+        <!-- Tab 2: 3 Kisah Pertumbuhan Nyata -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="coach-stories">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <span class="swipe-hint">Geser ke samping untuk melihat 3 kisah &rarr;</span>
+            <div class="card-grid--three mobile-swipe">
+              <div class="story-card">
+                <div class="story-head">
+                  <span>Loso &bull; Herbal &bull; Bangun Jaringan</span>
+                  <strong>Ratusan Mitra</strong>
+                </div>
+                <div class="story-body">
+                  <strong>Omzet Miliaran Rupiah</strong>
+                  <p>Bisnis herbal berkembang lewat kemitraan hingga menjangkau ratusan mitra dengan omzet miliaran rupiah.</p>
+                </div>
+              </div>
+
+              <div class="story-card">
+                <div class="story-head">
+                  <span>Febri &bull; Kuliner &bull; Replikasi Bisnis</span>
+                  <strong>1 Warung &rarr; Cabang</strong>
+                </div>
+                <div class="story-body">
+                  <strong>Ekspansi Multi-Lokasi</strong>
+                  <p>Berawal dari satu warung makan, berkembang menjadi restoran dengan beberapa cabang di berbagai lokasi.</p>
+                </div>
+              </div>
+
+              <div class="story-card">
+                <div class="story-head">
+                  <span>Pak Pungki &bull; Buku Tahunan</span>
+                  <strong>Meng-Indonesia</strong>
+                </div>
+                <div class="story-body">
+                  <strong>Menjangkau Pasar Nasional</strong>
+                  <p>Bisnis buku tahunan sekolah yang kini melayani pasar di berbagai wilayah Indonesia.</p>
+                </div>
+              </div>
+            </div>
+
+            <p class="section-note">
+              Kisah nyata berdasarkan keterangan Coach Fitra; periode omzet Loso tidak disebutkan. Bukan kutipan testimoni langsung, bukan klaim alumni SBM1T, dan bukan data teraudit. Hasil tiap bisnis berbeda.
             </p>
           </div>
         </div>
 
-        <p data-reveal style="margin:0;font-size:15px;line-height:1.6;max-width:680px">
-          Instagram: @fitra.saleh_hehanussa
-        </p>
+        <!-- Tab 3: 7 Sektor Industri -->
+        <div class="tab-panel" role="tabpanel" data-tab-panel="coach-industries">
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div class="industry-grid">
+              <div class="industry-chip"><strong>Retail</strong><span>Kepala toko &amp; layanan seragam tanpa owner jaga terus.</span></div>
+              <div class="industry-chip"><strong>Distribusi</strong><span>Sales aktif dengan target, bukan menunggu order.</span></div>
+              <div class="industry-chip"><strong>Manufaktur</strong><span>Produk konsisten, kerja teratur, siap tambah pesanan.</span></div>
+              <div class="industry-chip"><strong>Jasa</strong><span>Layanan bermutu tanpa bergantung pada satu ahli.</span></div>
+              <div class="industry-chip"><strong>Klinik &amp; Beauty</strong><span>Pelanggan kembali, layanan terjaga, laba terkendali.</span></div>
+              <div class="industry-chip"><strong>Kuliner</strong><span>Standar resep, layanan &amp; tim siap buka cabang.</span></div>
+              <div class="industry-chip"><strong>Bisnis Keluarga</strong><span>Punya pemimpin &amp; sistem yang dapat diwariskan.</span></div>
+            </div>
+            <p class="section-note">Ilustrasi sasaran perubahan lintas industri; bukan jaminan hasil program.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         9. CALL TO ACTION PENUTUP (CLOSING CTA)
+         9. FAQ: PERTANYAAN SEBELUM MENDAFTAR (ACCORDION RINGKAS — BAB 12)
          ========================================================================= -->
-    <section class="parallax-section page-section" style="background:#591a1b;color:#fff;padding:72px 24px">
+    <section id="faq" class="page-section bg-cream">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow-label" data-reveal>FAQ</span>
+          <h2 class="section-title" data-reveal>Masih ragu untuk memulai?</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" data-reveal>
+            <summary>Saya terlalu sibuk. Apakah bisa ikut?</summary>
+            <div class="faq-answer">
+              Justru SBM1T ditujukan untuk owner yang ingin mengurangi ketergantungan bisnis padanya. Ajak tim inti Anda, lalu siapkan waktu belajar dan eksekusi bersama.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Sudah pernah ikut banyak kelas bisnis. Apa bedanya?</summary>
+            <div class="faq-answer">
+              Fokusnya bukan teori. Anda mengajak tim langsung menerapkan pelajaran lewat PR nyata, lalu membahas hasil dan kendalanya bersama Coach.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Saya belum punya manager yang kuat.</summary>
+            <div class="faq-answer">
+              Ajak PIC, supervisor, atau calon leader yang Anda percayai. Proses belajar di SBM1T menjadi ruang membentuk pemimpin dari dalam perusahaan.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Bisnis saya berbeda dengan peserta lain.</summary>
+            <div class="faq-answer">
+              Empat bidang utama bisnis (HRD, Sales &amp; Marketing, Keuangan, Operasional) dipelajari lintas industri dan penerapannya disesuaikan kondisi bisnis Anda.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Saya tinggal di luar kota. Apakah bisa ikut?</summary>
+            <div class="faq-answer">
+              Bisa. Anda dan tim dapat mengikuti kelas melalui Zoom serta mengulang materi lewat rekaman. Agenda tatap muka mengikuti jadwal chapter/admin.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Apakah hasilnya dijamin?</summary>
+            <div class="faq-answer">
+              Tidak ada janji omzet atau keuntungan tertentu. SBM1T memberi peta 400 sistem, pendampingan, dan evaluasi; hasil bergantung pada komitmen penerapan tim.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Kapan bisa mulai dan sampai kapan belajarnya?</summary>
+            <div class="faq-answer">
+              Mulai kapan saja dengan sistem rolling tanpa tunggu batch baru. Pembelajaran berkelanjutan mengikuti kebutuhan bisnis dan siklus berjalan.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         10. CALL TO ACTION PENUTUP (CLOSING CTA)
+         ========================================================================= -->
+    <section class="parallax-section page-section bg-maroon">
       <div class="parallax-glow parallax-glow--gold" data-parallax-speed="0.18" aria-hidden="true"></div>
       <div class="parallax-glow parallax-glow--maroon" data-parallax-speed="-0.15" aria-hidden="true"></div>
 
-      <div class="parallax-content section-inner" style="max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
-        <h2 data-reveal style="margin:0;font:800 34px/1.2 Montserrat,sans-serif;max-width:760px">
-          Program ini bukan untuk yang mau santai
-        </h2>
-        <p class="section-lead" data-reveal data-reveal-delay="1" style="margin:0;font-size:19px;line-height:1.6;max-width:680px">
-          Jika Anda hanya mencari motivasi, teori bisnis, atau seminar singkat, program ini mungkin bukan untuk Anda. Kami mencari owner yang lelah dengan stagnasi dan siap mengeksekusi sistem.
+      <div class="parallax-content section-inner">
+        <span class="eyebrow-pill" data-reveal>Siap Naik Kelas Bersama Tim?</span>
+        <h2 class="section-title" data-reveal>Program ini bukan untuk yang mau santai</h2>
+        <p class="section-lead" data-reveal data-reveal-delay="1">
+          Jika Anda hanya mencari motivasi atau seminar singkat, program ini mungkin bukan untuk Anda. Kami mencari owner dan tim yang siap mengeksekusi sistem nyata.
         </p>
         <a
+          class="btn-primary"
           data-wa-cta
           data-reveal
           data-reveal-delay="2"
           href="https://wa.me/6288985501916?text=Halo%2C%20saya%20tertarik%20untuk%20mengikuti%20program%20SBM1T%20%28Sekolah%20Bisnis%20Manajemen%201%20Triliun%29.%20Mohon%20informasi%20pendaftaran%20dan%20detail%20programnya.%20Terima%20kasih."
           target="_blank"
           rel="noopener"
-          style="align-self:flex-start;background:#f5c518;color:#591a1b;padding:16px 28px;border-radius:6px;font:700 17px Montserrat,sans-serif;text-decoration:none"
-        >Bergabung dengan kami</a>
-        
+        >Saya Siap Ikut SBM1T</a>
       </div>
     </section>
 
@@ -546,7 +1021,7 @@
             decoding="async"
           >
           <p class="footer-tagline">
-            Sekolah Bisnis Manajemen 1 Triliun - Program mentoring membangun sistem, tim, dan kontrol bisnis.
+            Sekolah Bisnis Manajemen 1 Triliun — Program mentoring membangun sistem, tim, dan kontrol bisnis.
           </p>
         </div>
 
@@ -554,7 +1029,7 @@
           <h3 class="footer-heading">Kontak &amp; Alamat</h3>
 
           <div class="footer-item">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="2"/>
               <path d="M22 6l-10 7L2 6"/>
             </svg>
@@ -565,7 +1040,7 @@
           </div>
 
           <div class="footer-item">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
               <circle cx="12" cy="10" r="3"/>
             </svg>
@@ -578,13 +1053,13 @@
       </div>
 
       <div class="footer-bottom">
-        &copy; 2027 SBM1T  Sekolah Bisnis Manajemen 1 Triliun.
+        &copy; 2027 SBM1T — Sekolah Bisnis Manajemen 1 Triliun.
       </div>
     </div>
   </footer>
 
   <!-- =========================================================================
-       SCRIPTS: WHATSAPP LEAD ROTATOR & PARALLAX SCROLL
+       SCRIPTS: WHATSAPP LEAD ROTATOR, INTERACTIVE TABS & PARALLAX SCROLL
        ========================================================================= -->
   <script src="asset/wa-rotator.js" defer></script>
   <script src="asset/parallax.js" defer></script>
